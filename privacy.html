@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Rovin privacy details. English analysis and translation run locally in the Chrome extension."
+    />
+    <title>Privacy · Rovin</title>
+    <link rel="icon" href="/assets/rovin-icon-direction.png" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Rovin home">
+        <span class="brand-mark" aria-hidden="true">↗</span>
+        <span>Rovin</span>
+      </a>
+      <a class="header-cta" href="/">Back to Rovin</a>
+    </header>
+    <main class="section-shell" style="max-width: 760px; padding: 80px 0 120px">
+      <p class="eyebrow">Privacy</p>
+      <h1 style="font-size: clamp(48px, 8vw, 82px)">Quiet by design.</h1>
+      <p style="color: var(--muted); font-size: 18px; max-width: 620px">
+        Rovin is a local-first Chrome extension for reading English. This page
+        describes the current behavior of the public release.
+      </p>
+      <div style="border-top: 1px solid var(--line); margin-top: 58px; padding-top: 28px">
+        <h2 style="font-size: 38px">What Rovin reads</h2>
+        <p style="color: var(--muted)">
+          Rovin reads the visible English text you actively ask it to analyze
+          through the Chrome extension. It does not run on every page in the
+          background.
+        </p>
+        <h2 style="font-size: 38px; margin-top: 48px">Where analysis runs</h2>
+        <p style="color: var(--muted)">
+          Sentence analysis, structure display, and the bundled translation
+          model run inside the extension. Rovin does not require an account or
+          an API key.
+        </p>
+        <h2 style="font-size: 38px; margin-top: 48px">What Rovin stores</h2>
+        <p style="color: var(--muted)">
+          The public extension does not maintain a Rovin reading history or a
+          remote profile. The website may receive ordinary web request data
+          from the hosting provider, such as a request time and IP address,
+          according to the provider's infrastructure policy.
+        </p>
+        <p style="color: var(--muted); margin-top: 48px">
+          Questions can be sent through the
+          <a
+            class="text-link"
+            href="https://github.com/hyperleoon/rovin-site/issues"
+            >Rovin GitHub Issues</a
+          >.
+        </p>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="section-shell footer-inner">
+        <a class="brand brand--footer" href="/">
+          <span class="brand-mark" aria-hidden="true">↗</span>
+          <span>Rovin</span>
+        </a>
+        <p>Read English in place.</p>
+      </div>
+    </footer>
+  </body>
+</html>
